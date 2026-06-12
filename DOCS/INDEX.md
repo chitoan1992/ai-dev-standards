@@ -132,6 +132,7 @@ Located in `/PLAYBOOKS/`:
 - [Backup and Restore](../PLAYBOOKS/backup-and-restore.md)
 - [Database Migration](../PLAYBOOKS/database-migration.md)
 - [Deployment Checklist](../PLAYBOOKS/deployment-checklist.md)
+- [Finding Purpose Beyond Yourself](../PLAYBOOKS/finding-purpose-beyond-self.md)
 - [Incident Response](../PLAYBOOKS/incident-response.md)
 - [Rollback Procedure](../PLAYBOOKS/rollback-procedure.md)
 - [Validation-First Development](../PLAYBOOKS/validation-first-development.md)
