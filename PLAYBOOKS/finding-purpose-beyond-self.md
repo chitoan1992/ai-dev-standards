@@ -12,6 +12,7 @@
 - **B) Too Many Causes** - Care about everything, committed to nothing
 - **C) Big Dream, No Action** - Know the cause, haven't started serving it
 - **D) Started, Losing Steam** - Began something meaningful, motivation fading
+- **E) Want It to Last** - Have a 30-day win, now want an ultimate purpose across years
 
 → Jump to your section below
 
@@ -134,6 +135,65 @@ Read your 30 "how it felt" lines in order, then answer:
 
 - Re-read your Day 3 answer: the named person. They are still real.
 - The restlessness that started this search is a feature: truly empty people never ask whether their life means something. The best part of you is demanding to be used.
+
+---
+
+## Section E: Going Continuous (Evaluate & Improve the Plan Itself)
+
+**Problem:** One 30-day win is great, but you want an *ultimate* purpose — something you climb to across years, not a single cycle.
+
+### Treat Each Cycle as an Experiment
+
+Write your commitment as a **falsifiable hypothesis**, not a wish:
+
+```
+"I believe my purpose involves [verb from your usefulness pattern]
+ for [named group/person], because doing it makes me feel [X]
+ and produces [concrete benefit for them]."
+```
+
+The 30-day act is the experiment that tests it.
+
+### Score the Cycle (the CHECK step)
+
+At day 30, rate 1–5 on each — this replaces "how did it feel?" with evidence you can compare across cycles:
+
+| Dimension | Question | 1–5 |
+|---|---|---|
+| Energy | Did it give more than it took? | |
+| Service | Can I point to what changed for them? | |
+| Sustainability | Could I do this for a year? | |
+| Identity fit | Did it feel like *me*? | |
+| Growth | Did it stretch me? | |
+
+**Total / 25.** Then pick one move:
+
+- **20–25 → SCALE** — more time, more people, longer horizon (this is how 30 min/day grows into a life's work)
+- **12–19 → REFINE** — change one variable (the lowest-scoring dimension names what to fix) and rerun
+- **Below 12 → PIVOT** — back to Section A, new hypothesis. Spending 30 days to learn it's wrong beats spending 30 years.
+
+### Review Cadence
+
+| When | Time | Do |
+|---|---|---|
+| Daily | 1 min | Two-line journal |
+| Monthly | 30 min | Score rubric, pick SCALE/REFINE/PIVOT, rewrite hypothesis |
+| Quarterly | 1 hr | Read last 3 hypotheses — are they converging? |
+| Yearly | half a day | Write the year's arc statement |
+
+### The Purpose Ladder
+
+You climb to an ultimate purpose; you don't pick it from the top:
+
+```
+Year 3+  : Ultimate purpose (a direction worth your life)
+Year 1–2 : A through-line across many cycles
+Quarter  : A confirmed cause (3 cycles agree)
+Month    : A confirmed act (one cycle scores ≥ 20)
+Day 1    : A hypothesis (a guess worth 30 days)
+```
+
+The "ultimate" emerges from the pattern of what kept scoring high — not a single revelation. You never need to see the top to climb the next rung.
 
 ---
 
