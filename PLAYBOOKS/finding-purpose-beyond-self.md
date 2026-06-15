@@ -195,6 +195,26 @@ Day 1    : A hypothesis (a guess worth 30 days)
 
 The "ultimate" emerges from the pattern of what kept scoring high — not a single revelation. You never need to see the top to climb the next rung.
 
+### Schedule the Loop (so it actually fires)
+
+A cadence only works if it reminds you. Put these five recurring reminders on a calendar — the durable version is an `.ics` you import to your phone, so it keeps firing for years independent of any app or session:
+
+| Reminder | Time | Repeat |
+|---|---|---|
+| Two-line journal | 21:00 | daily |
+| Re-read the week — just notice | Sunday 20:00 | weekly |
+| Score the cycle /25 → Scale/Refine/Pivot | 20:00 | every 30 days |
+| Convergence check (last 3 hypotheses) | 19:00 | every 90 days |
+| Yearly arc statement | 10:00 | yearly |
+
+Generate the file with the companion skill's script:
+
+```bash
+python generate_reminders.py --start 2026-06-16 --journal-time 21:00 --lang en
+```
+
+(See the `finding-purpose-beyond-self` skill: `scripts/generate_reminders.py` and `references/reminder-schedule.md`.)
+
 ---
 
 ## Anti-Patterns
